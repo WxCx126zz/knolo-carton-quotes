@@ -1,0 +1,229 @@
+[
+  {
+    "month": "april",
+    "needPieces": 120,
+    "capacityPieces": 144,
+    "evidence": [
+      "rules",
+      "willow-april",
+      "cedar",
+      "elm"
+    ],
+    "result": {
+      "status": "choose",
+      "winners": [
+        "willow-april"
+      ],
+      "totalFen": 12000,
+      "pieces": 144,
+      "costs": [
+        {
+          "id": "willow-april",
+          "order": {
+            "cartons": 12,
+            "pieces": 144,
+            "goodsFen": 12000,
+            "freightFen": 0,
+            "totalFen": 12000
+          }
+        },
+        {
+          "id": "cedar",
+          "order": {
+            "cartons": 6,
+            "pieces": 120,
+            "goodsFen": 12300,
+            "freightFen": 0,
+            "totalFen": 12300
+          }
+        },
+        {
+          "id": "elm",
+          "order": null
+        }
+      ]
+    }
+  },
+  {
+    "month": "may",
+    "needPieces": 120,
+    "capacityPieces": 144,
+    "evidence": [
+      "rules",
+      "willow-may",
+      "cedar",
+      "elm"
+    ],
+    "result": {
+      "status": "choose",
+      "winners": [
+        "cedar"
+      ],
+      "totalFen": 12300,
+      "pieces": 120,
+      "costs": [
+        {
+          "id": "willow-may",
+          "order": {
+            "cartons": 10,
+            "pieces": 120,
+            "goodsFen": 10000,
+            "freightFen": 3000,
+            "totalFen": 13000
+          }
+        },
+        {
+          "id": "cedar",
+          "order": {
+            "cartons": 6,
+            "pieces": 120,
+            "goodsFen": 12300,
+            "freightFen": 0,
+            "totalFen": 12300
+          }
+        },
+        {
+          "id": "elm",
+          "order": null
+        }
+      ]
+    }
+  },
+  {
+    "month": "april",
+    "needPieces": 120,
+    "capacityPieces": 143,
+    "evidence": [
+      "rules",
+      "willow-april",
+      "cedar",
+      "elm"
+    ],
+    "result": {
+      "status": "choose",
+      "winners": [
+        "cedar"
+      ],
+      "totalFen": 12300,
+      "pieces": 120,
+      "costs": [
+        {
+          "id": "willow-april",
+          "order": {
+            "cartons": 10,
+            "pieces": 120,
+            "goodsFen": 10000,
+            "freightFen": 3000,
+            "totalFen": 13000
+          }
+        },
+        {
+          "id": "cedar",
+          "order": {
+            "cartons": 6,
+            "pieces": 120,
+            "goodsFen": 12300,
+            "freightFen": 0,
+            "totalFen": 12300
+          }
+        },
+        {
+          "id": "elm",
+          "order": null
+        }
+      ]
+    }
+  },
+  {
+    "month": "april",
+    "needPieces": 120,
+    "capacityPieces": 144,
+    "evidence": [
+      "rules",
+      "willow-april",
+      "cedar",
+      "elm",
+      "birch"
+    ],
+    "result": {
+      "status": "clarify",
+      "field": "priceBasis",
+      "suppliers": [
+        "birch"
+      ]
+    }
+  },
+  {
+    "month": "april",
+    "needPieces": 121,
+    "capacityPieces": 129,
+    "evidence": [
+      "rules",
+      "willow-april",
+      "cedar",
+      "elm"
+    ],
+    "result": {
+      "status": "no-fit",
+      "costs": [
+        {
+          "id": "willow-april",
+          "order": null
+        },
+        {
+          "id": "cedar",
+          "order": null
+        },
+        {
+          "id": "elm",
+          "order": null
+        }
+      ]
+    }
+  },
+  {
+    "month": "may",
+    "needPieces": 150,
+    "capacityPieces": 160,
+    "evidence": [
+      "rules",
+      "willow-may",
+      "cedar",
+      "elm"
+    ],
+    "result": {
+      "status": "choose",
+      "winners": [
+        "elm"
+      ],
+      "totalFen": 12800,
+      "pieces": 160,
+      "costs": [
+        {
+          "id": "willow-may",
+          "order": null
+        },
+        {
+          "id": "cedar",
+          "order": {
+            "cartons": 8,
+            "pieces": 160,
+            "goodsFen": 16400,
+            "freightFen": 0,
+            "totalFen": 16400
+          }
+        },
+        {
+          "id": "elm",
+          "order": {
+            "cartons": 8,
+            "pieces": 160,
+            "goodsFen": 12800,
+            "freightFen": 0,
+            "totalFen": 12800
+          }
+        }
+      ]
+    }
+  }
+]
